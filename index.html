@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA BEAUTY CLINIC — 美しさは、科学で叶える</title>
+  <meta name="description" content="AURA BEAUTY CLINICは、丁寧なカウンセリングと最新の医療技術で、あなたの美しさを叶える美容皮膚科・美容外科クリニックです。表参道駅徒歩2分。">
+  <!-- OGP -->
+  <meta property="og:title" content="AURA BEAUTY CLINIC — 美しさは、科学で叶える">
+  <meta property="og:description" content="丁寧なカウンセリングと最新の医療技術で、あなたの美しさを叶える美容皮膚科・美容外科クリニック。表参道駅徒歩2分。">
+  <meta property="og:image" content="https://aura-beauty-clinic.com/ogp.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80' font-family='serif' fill='%23C8A87E'>A</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading -->
+  <div class="loading" id="loading">
+    <div class="loading__inner">
+      <span class="loading__text">AURA BEAUTY CLINIC</span>
+      <div class="loading__bar"><div class="loading__bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-main">AURA</span>
+        <span class="header__logo-sub">BEAUTY CLINIC</span>
+      </a>
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__nav-list">
+          <li><a href="#treatment" class="header__nav-link">MENU</a></li>
+          <li><a href="#treatment" class="header__nav-link">TREATMENT</a></li>
+          <li><a href="#doctor" class="header__nav-link">DOCTOR</a></li>
+          <li><a href="#price" class="header__nav-link">PRICE</a></li>
+          <li><a href="#access" class="header__nav-link">ACCESS</a></li>
+          <li><a href="#contact" class="header__nav-link">CONTACT</a></li>
+        </ul>
+        <!-- Mobile-only CTA inside hamburger menu -->
+        <div class="header__nav-cta">
+          <a href="tel:0367120000" class="header__nav-tel">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>03-6712-0000</span>
+          </a>
+          <a href="#contact" class="btn btn--primary header__nav-booking">WEB予約はこちら</a>
+        </div>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0367120000" class="header__tel">
+          <svg class="header__tel-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>03-6712-0000</span>
+        </a>
+        <a href="#contact" class="header__cta btn btn--primary">WEB予約</a>
+      </div>
+      <button class="header__burger" id="burger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__placeholder">
+          <span>Clinic Interior Image</span>
+        </div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__label animate-item">AURA BEAUTY CLINIC</p>
+        <h1 class="hero__title animate-item">あなたの"なりたい"を、<br>医学の力で</h1>
+        <p class="hero__subtitle animate-item">丁寧なカウンセリングと確かな技術で、<br class="sp-only">一人ひとりに最適な美をご提案します</p>
+        <a href="#contact" class="btn btn--primary btn--lg hero__cta animate-item">無料カウンセリング予約</a>
+      </div>
+    </section>
+
+    <!-- Numbers Bar -->
+    <section class="numbers section--dark" id="numbers">
+      <div class="container">
+        <div class="numbers__grid">
+          <div class="numbers__item animate-item">
+            <span class="numbers__value" data-target="15000">0</span>
+            <span class="numbers__unit">件+</span>
+            <p class="numbers__label">累計症例数</p>
+          </div>
+          <div class="numbers__item animate-item">
+            <span class="numbers__value" data-target="98.7">0</span>
+            <span class="numbers__unit">%</span>
+            <p class="numbers__label">患者満足度</p>
+          </div>
+          <div class="numbers__item animate-item">
+            <span class="numbers__value" data-target="92">0</span>
+            <span class="numbers__unit">%</span>
+            <p class="numbers__label">リピート率</p>
+          </div>
+          <div class="numbers__item animate-item">
+            <span class="numbers__value" data-target="5">0</span>
+            <span class="numbers__unit">年目</span>
+            <p class="numbers__label">開院</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign -->
+    <section class="campaign section" id="campaign">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">CAMPAIGN</p>
+          <h2 class="section__title">今月のキャンペーン</h2>
+        </div>
+        <div class="campaign__grid">
+          <div class="campaign__card animate-item">
+            <span class="campaign__badge">初回限定</span>
+            <h3 class="campaign__name">ハイフ（HIFU）全顔</h3>
+            <div class="campaign__pricing">
+              <p class="campaign__original">通常 ¥29,800</p>
+              <p class="campaign__arrow">→</p>
+              <p class="campaign__sale">¥19,800<span>（税込）</span></p>
+            </div>
+          </div>
+          <div class="campaign__card animate-item">
+            <span class="campaign__badge">初回限定</span>
+            <h3 class="campaign__name">ピコレーザー（シミ取り）</h3>
+            <div class="campaign__pricing">
+              <p class="campaign__original">通常 ¥9,800</p>
+              <p class="campaign__arrow">→</p>
+              <p class="campaign__sale">¥6,800<span>（税込）</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concern -->
+    <section class="concern section section--ivory" id="concern">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">CONCERN</p>
+          <h2 class="section__title">こんなお悩みありませんか？</h2>
+        </div>
+        <div class="concern__grid">
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12s1.5 2 4 2 4-2 4-2"/><circle cx="9" cy="9" r="1" fill="#C8A87E"/><circle cx="15" cy="9" r="1" fill="#C8A87E"/></svg>
+            </div>
+            <p class="concern__text">シミ・くすみが気になる</p>
+          </div>
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s0 3 4 3 4-3 4-3"/><path d="M7 10.5c.5-1 1.5-1.5 2.5-1s1.5 1.5 1 2.5"/></svg>
+            </div>
+            <p class="concern__text">たるみ・ほうれい線が深くなった</p>
+          </div>
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></svg>
+            </div>
+            <p class="concern__text">毛穴の開き・ニキビ跡が目立つ</p>
+          </div>
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><path d="M12 2a10 10 0 00-7 17.1V22l3.5-2 3.5 2 3.5-2 3.5 2v-2.9A10 10 0 0012 2z"/><path d="M8 11v0M16 11v0M9 15c1 1 5 1 6 0"/></svg>
+            </div>
+            <p class="concern__text">小顔になりたい</p>
+          </div>
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+            </div>
+            <p class="concern__text">肌のハリ・ツヤを取り戻したい</p>
+          </div>
+          <div class="concern__item animate-item">
+            <div class="concern__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <p class="concern__text">エイジングケアを始めたい</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reasons -->
+    <section class="reasons section">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">WHY CHOOSE US</p>
+          <h2 class="section__title">AURA BEAUTY CLINICが<br class="sp-only">選ばれる3つの理由</h2>
+        </div>
+        <div class="reasons__list">
+          <div class="reasons__item animate-item">
+            <div class="reasons__number">01</div>
+            <div class="reasons__image">
+              <div class="reasons__placeholder"><span>Counseling Image</span></div>
+            </div>
+            <div class="reasons__body">
+              <h3 class="reasons__title">院長による丁寧なカウンセリング</h3>
+              <p class="reasons__desc">施術前に30分以上のカウンセリングを実施。お一人おひとりのお悩みやご希望を丁寧にお伺いし、最適な治療プランをご提案いたします。無理な勧誘は一切ございません。</p>
+            </div>
+          </div>
+          <div class="reasons__item reasons__item--reverse animate-item">
+            <div class="reasons__number">02</div>
+            <div class="reasons__image">
+              <div class="reasons__placeholder"><span>Medical Equipment Image</span></div>
+            </div>
+            <div class="reasons__body">
+              <h3 class="reasons__title">最新の医療機器を完備</h3>
+              <p class="reasons__desc">FDA承認の最新機器を多数導入。安全性と効果が医学的に認められた機器のみを使用し、より高い治療効果を追求しています。</p>
+            </div>
+          </div>
+          <div class="reasons__item animate-item">
+            <div class="reasons__number">03</div>
+            <div class="reasons__image">
+              <div class="reasons__placeholder"><span>Aftercare Image</span></div>
+            </div>
+            <div class="reasons__body">
+              <h3 class="reasons__title">アフターケアまで徹底</h3>
+              <p class="reasons__desc">施術後も安心のサポート体制を整えています。万が一のトラブル時も迅速に対応。定期的なフォローアップで、美しさの持続をお手伝いします。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatment -->
+    <section class="treatment section section--ivory" id="treatment">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">TREATMENT</p>
+          <h2 class="section__title">人気施術メニュー</h2>
+        </div>
+        <div class="treatment__grid">
+          <div class="treatment__card animate-item">
+            <div class="treatment__image">
+              <div class="treatment__placeholder"><span>HIFU Treatment</span></div>
+            </div>
+            <div class="treatment__body">
+              <span class="treatment__tag">たるみ改善</span>
+              <h3 class="treatment__name">ハイフ（HIFU）</h3>
+              <p class="treatment__desc">超音波エネルギーでSMAS筋膜に直接アプローチ。切らずにリフトアップを実現し、自然な引き締め効果が期待できます。</p>
+              <p class="treatment__price">¥29,800<span>〜（税込）</span></p>
+            </div>
+          </div>
+          <div class="treatment__card animate-item">
+            <div class="treatment__image">
+              <div class="treatment__placeholder"><span>Pico Laser</span></div>
+            </div>
+            <div class="treatment__body">
+              <span class="treatment__tag">シミ除去</span>
+              <h3 class="treatment__name">ピコレーザー</h3>
+              <p class="treatment__desc">ピコ秒（1兆分の1秒）の超短パルスで、シミ・そばかすの原因となるメラニン色素を微細に粉砕。ダウンタイムも最小限です。</p>
+              <p class="treatment__price">¥9,800<span>〜（税込）</span></p>
+            </div>
+          </div>
+          <div class="treatment__card animate-item">
+            <div class="treatment__image">
+              <div class="treatment__placeholder"><span>Dermapen 4</span></div>
+            </div>
+            <div class="treatment__body">
+              <span class="treatment__tag">毛穴改善</span>
+              <h3 class="treatment__name">ダーマペン4</h3>
+              <p class="treatment__desc">16本の極細針で肌に微細な穴を開け、自然治癒力を活性化。コラーゲン生成を促進し、毛穴の開きやニキビ跡を改善します。</p>
+              <p class="treatment__price">¥19,800<span>〜（税込）</span></p>
+            </div>
+          </div>
+          <div class="treatment__card animate-item">
+            <div class="treatment__image">
+              <div class="treatment__placeholder"><span>Botox Injection</span></div>
+            </div>
+            <div class="treatment__body">
+              <span class="treatment__tag">シワ改善</span>
+              <h3 class="treatment__name">ボトックス注射</h3>
+              <p class="treatment__desc">厚生労働省承認のボツリヌストキシン製剤を使用。表情ジワを自然に改善し、若々しい印象へ導きます。施術時間わずか10分程度。</p>
+              <p class="treatment__price">¥14,800<span>〜（税込）</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before/After -->
+    <section class="beforeafter section" id="beforeafter">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">BEFORE &amp; AFTER</p>
+          <h2 class="section__title">症例写真</h2>
+        </div>
+        <div class="beforeafter__grid">
+          <div class="beforeafter__card animate-item">
+            <div class="beforeafter__images">
+              <div class="beforeafter__img beforeafter__img--before">
+                <span class="beforeafter__label-tag">BEFORE</span>
+              </div>
+              <div class="beforeafter__img beforeafter__img--after">
+                <span class="beforeafter__label-tag">AFTER</span>
+              </div>
+            </div>
+            <div class="beforeafter__info">
+              <h3 class="beforeafter__name">ハイフ（HIFU）</h3>
+              <p class="beforeafter__meta">40代女性 / 施術回数: 3回</p>
+            </div>
+          </div>
+          <div class="beforeafter__card animate-item">
+            <div class="beforeafter__images">
+              <div class="beforeafter__img beforeafter__img--before">
+                <span class="beforeafter__label-tag">BEFORE</span>
+              </div>
+              <div class="beforeafter__img beforeafter__img--after">
+                <span class="beforeafter__label-tag">AFTER</span>
+              </div>
+            </div>
+            <div class="beforeafter__info">
+              <h3 class="beforeafter__name">ピコレーザー</h3>
+              <p class="beforeafter__meta">30代女性 / 施術回数: 2回</p>
+            </div>
+          </div>
+          <div class="beforeafter__card animate-item">
+            <div class="beforeafter__images">
+              <div class="beforeafter__img beforeafter__img--before">
+                <span class="beforeafter__label-tag">BEFORE</span>
+              </div>
+              <div class="beforeafter__img beforeafter__img--after">
+                <span class="beforeafter__label-tag">AFTER</span>
+              </div>
+            </div>
+            <div class="beforeafter__info">
+              <h3 class="beforeafter__name">ダーマペン4</h3>
+              <p class="beforeafter__meta">20代女性 / 施術回数: 5回</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctor -->
+    <section class="doctor section section--ivory" id="doctor">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">DOCTOR</p>
+          <h2 class="section__title">院長紹介</h2>
+        </div>
+        <div class="doctor__content animate-item">
+          <div class="doctor__photo">
+            <div class="doctor__placeholder"><span>Doctor Photo</span></div>
+          </div>
+          <div class="doctor__info">
+            <p class="doctor__position">院長</p>
+            <h3 class="doctor__name">鈴木 美咲<span class="doctor__name-reading">すずき みさき</span></h3>
+            <div class="doctor__career">
+              <h4 class="doctor__career-title">経歴</h4>
+              <ul class="doctor__career-list">
+                <li><span class="doctor__career-year">2005年</span>東京大学医学部 卒業</li>
+                <li><span class="doctor__career-year">2005年</span>東京大学附属病院 形成外科 入局</li>
+                <li><span class="doctor__career-year">2008年</span>大手美容外科クリニック 勤務</li>
+                <li><span class="doctor__career-year">2015年</span>同院 主任医師（累計症例実績 12,000件以上）</li>
+                <li><span class="doctor__career-year">2020年</span>AURA BEAUTY CLINIC 開院</li>
+              </ul>
+            </div>
+            <div class="doctor__message">
+              <p>「美容医療は"魔法"ではありません。お一人おひとりの肌と向き合い、その方にとって本当に必要な治療だけをご提案する — それが私の信念です。まずはお気軽にご相談ください。一緒に、あなたらしい美しさを見つけていきましょう。」</p>
+            </div>
+            <div class="doctor__qualifications">
+              <span class="doctor__qualification">日本美容外科学会認定専門医</span>
+              <span class="doctor__qualification">日本皮膚科学会会員</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section class="flow section">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">FLOW</p>
+          <h2 class="section__title">施術の流れ</h2>
+        </div>
+        <div class="flow__timeline">
+          <div class="flow__step animate-item">
+            <div class="flow__step-number">STEP 01</div>
+            <div class="flow__step-content">
+              <h3 class="flow__step-title">WEB予約・お電話</h3>
+              <p class="flow__step-desc">当サイトの予約フォームまたはお電話にて、ご希望の日時をお知らせください。</p>
+            </div>
+          </div>
+          <div class="flow__step animate-item">
+            <div class="flow__step-number">STEP 02</div>
+            <div class="flow__step-content">
+              <h3 class="flow__step-title">カウンセリング（30分〜）</h3>
+              <p class="flow__step-desc">院長がお悩みやご希望を丁寧にヒアリング。肌状態を診察し、最適な施術プランをご提案します。</p>
+            </div>
+          </div>
+          <div class="flow__step animate-item">
+            <div class="flow__step-number">STEP 03</div>
+            <div class="flow__step-content">
+              <h3 class="flow__step-title">施術（内容により15分〜60分）</h3>
+              <p class="flow__step-desc">清潔な個室にて、リラックスした状態で施術を受けていただけます。</p>
+            </div>
+          </div>
+          <div class="flow__step animate-item">
+            <div class="flow__step-number">STEP 04</div>
+            <div class="flow__step-content">
+              <h3 class="flow__step-title">アフターケア説明</h3>
+              <p class="flow__step-desc">施術後の注意事項やホームケアについて、わかりやすくご説明いたします。</p>
+            </div>
+          </div>
+          <div class="flow__step animate-item">
+            <div class="flow__step-number">STEP 05</div>
+            <div class="flow__step-content">
+              <h3 class="flow__step-title">次回予約・お会計</h3>
+              <p class="flow__step-desc">ご希望の方は次回のご予約も承ります。各種クレジットカード・医療ローンにも対応。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Price -->
+    <section class="price section section--ivory" id="price">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">PRICE</p>
+          <h2 class="section__title">料金一覧</h2>
+        </div>
+        <div class="price__tables">
+          <div class="price__category animate-item">
+            <h3 class="price__category-title">レーザー治療</h3>
+            <table class="price__table">
+              <thead>
+                <tr><th>施術名</th><th>通常料金（税込）</th><th>初回限定（税込）</th><th>備考</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>ピコレーザー（シミ取り）</td><td>¥9,800〜</td><td class="price__first">¥6,800〜</td><td>1箇所あたり</td></tr>
+                <tr><td>ピコトーニング</td><td>¥15,800</td><td class="price__first">¥12,800</td><td>全顔1回</td></tr>
+                <tr><td>レーザートーニング</td><td>¥12,800</td><td class="price__first">¥9,800</td><td>全顔1回</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price__category animate-item">
+            <h3 class="price__category-title">注入治療</h3>
+            <table class="price__table">
+              <thead>
+                <tr><th>施術名</th><th>通常料金（税込）</th><th>初回限定（税込）</th><th>備考</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>ボトックス注射</td><td>¥14,800〜</td><td class="price__first">¥11,800〜</td><td>1部位あたり</td></tr>
+                <tr><td>ヒアルロン酸注入</td><td>¥49,800〜</td><td class="price__first">¥39,800〜</td><td>1本あたり</td></tr>
+                <tr><td>水光注射</td><td>¥29,800</td><td class="price__first">¥24,800</td><td>全顔1回</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price__category animate-item">
+            <h3 class="price__category-title">マシン治療</h3>
+            <table class="price__table">
+              <thead>
+                <tr><th>施術名</th><th>通常料金（税込）</th><th>初回限定（税込）</th><th>備考</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>ハイフ（HIFU）</td><td>¥29,800〜</td><td class="price__first">¥19,800〜</td><td>全顔1回</td></tr>
+                <tr><td>ダーマペン4</td><td>¥19,800〜</td><td class="price__first">¥15,800〜</td><td>全顔1回</td></tr>
+                <tr><td>ポテンツァ</td><td>¥39,800〜</td><td class="price__first">¥29,800〜</td><td>全顔1回</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="price__note animate-item">※ 初回限定価格は、当院が初めての方に限ります。コース料金もご用意しております。詳しくはカウンセリング時にお尋ねください。</p>
+      </div>
+    </section>
+
+    <!-- Voice -->
+    <section class="voice section">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">VOICE</p>
+          <h2 class="section__title">お客様の声</h2>
+        </div>
+        <div class="voice__grid">
+          <div class="voice__card animate-item">
+            <div class="voice__stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <p class="voice__age">30代女性 / ハイフ施術</p>
+            <p class="voice__comment">「頬のたるみが気になり来院しました。施術直後から引き締まった感じがあり、1ヶ月後にはフェイスラインがすっきり。痛みも思ったより少なく、リピートしています。カウンセリングも丁寧で安心できました。」</p>
+          </div>
+          <div class="voice__card animate-item">
+            <div class="voice__stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <p class="voice__age">40代女性 / ピコレーザー</p>
+            <p class="voice__comment">「長年悩んでいたシミが2回の施術でかなり薄くなりました。他院では効果を感じなかったのに、こちらでは明らかに違いました。先生が肌質に合わせて出力を調整してくださり、信頼できます。」</p>
+          </div>
+          <div class="voice__card animate-item">
+            <div class="voice__stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span>
+            </div>
+            <p class="voice__age">20代女性 / ダーマペン4</p>
+            <p class="voice__comment">「ニキビ跡と毛穴の開きが改善されて、ファンデーションのノリが全然違います！3回コースを受けましたが、回を重ねるごとに肌質が良くなっていくのを実感しています。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section section--ivory">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">FAQ</p>
+          <h2 class="section__title">よくあるご質問</h2>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item animate-item">
+            <button class="faq__question" aria-expanded="false">
+              <span>痛みはありますか？</span>
+              <span class="faq__icon"></span>
+            </button>
+            <div class="faq__answer">
+              <p>施術内容によりますが、麻酔クリームや冷却装置を使用し、痛みを最小限に抑えています。ボトックス注射は細い針を使用するため、チクッとする程度です。痛みが不安な方はカウンセリング時にご相談ください。</p>
+            </div>
+          </div>
+          <div class="faq__item animate-item">
+            <button class="faq__question" aria-expanded="false">
+              <span>ダウンタイムはどれくらいですか？</span>
+              <span class="faq__icon"></span>
+            </button>
+            <div class="faq__answer">
+              <p>施術によって異なります。ボトックス注射はほぼダウンタイムなし、ダーマペンは2〜3日程度の赤みが出る場合があります。詳しくはカウンセリング時に、お仕事やご予定に合わせたスケジュールをご提案いたします。</p>
+            </div>
+          </div>
+          <div class="faq__item animate-item">
+            <button class="faq__question" aria-expanded="false">
+              <span>初回カウンセリングは無料ですか？</span>
+              <span class="faq__icon"></span>
+            </button>
+            <div class="faq__answer">
+              <p>はい、初回カウンセリングは無料です。お肌の状態を丁寧に診察し、最適な治療プランをご提案いたします。無理な勧誘は一切ございませんので、お気軽にお越しください。</p>
+            </div>
+          </div>
+          <div class="faq__item animate-item">
+            <button class="faq__question" aria-expanded="false">
+              <span>支払い方法は？</span>
+              <span class="faq__icon"></span>
+            </button>
+            <div class="faq__answer">
+              <p>現金、各種クレジットカード（VISA/Mastercard/JCB/AMEX）、医療ローン（最大60回払い）に対応しております。医療ローンをご希望の方は、身分証明書をお持ちください。</p>
+            </div>
+          </div>
+          <div class="faq__item animate-item">
+            <button class="faq__question" aria-expanded="false">
+              <span>未成年でも施術を受けられますか？</span>
+              <span class="faq__icon"></span>
+            </button>
+            <div class="faq__answer">
+              <p>18歳未満の方は保護者の同意書が必要です。18歳以上の未成年の方も、初回は保護者の同伴をお願いしております。まずはお電話にてご相談ください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="access section" id="access">
+      <div class="container">
+        <div class="section__header animate-item">
+          <p class="section__label">ACCESS</p>
+          <h2 class="section__title">クリニック情報</h2>
+        </div>
+        <div class="access__content animate-item">
+          <div class="access__map">
+            <div class="access__map-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C8A87E" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Google Map</span>
+            </div>
+          </div>
+          <div class="access__info">
+            <table class="access__table">
+              <tr>
+                <th>クリニック名</th>
+                <td>AURA BEAUTY CLINIC</td>
+              </tr>
+              <tr>
+                <th>住所</th>
+                <td>〒107-0062<br>東京都港区南青山3-1-30<br>AURA BLDG 5F</td>
+              </tr>
+              <tr>
+                <th>最寄り駅</th>
+                <td>東京メトロ 表参道駅<br>B1出口 徒歩2分</td>
+              </tr>
+              <tr>
+                <th>診療時間</th>
+                <td>10:00 - 19:00</td>
+              </tr>
+              <tr>
+                <th>休診日</th>
+                <td>水曜日・日曜日</td>
+              </tr>
+              <tr>
+                <th>電話番号</th>
+                <td><a href="tel:0367120000">03-6712-0000</a></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+      <div class="container">
+        <div class="cta-section__inner animate-item">
+          <p class="cta-section__label">RESERVATION</p>
+          <h2 class="cta-section__title">まずは無料カウンセリングから</h2>
+          <p class="cta-section__desc">お一人おひとりのお悩みに寄り添い、最適な治療プランをご提案します。<br>お気軽にご予約ください。</p>
+          <div class="cta-section__buttons">
+            <a href="#" class="btn btn--primary btn--lg">WEB予約はこちら</a>
+            <a href="tel:0367120000" class="cta-section__tel">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span>03-6712-0000</span>
+            </a>
+          </div>
+          <p class="cta-section__hours">受付時間: 10:00 - 19:00（水曜・日曜休診）</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Fixed CTA Bar -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:0367120000" class="mobile-cta__tel">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>電話予約</span>
+    </a>
+    <a href="#contact" class="mobile-cta__web">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg>
+      <span>WEB予約</span>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <span class="footer__logo-main">AURA</span>
+            <span class="footer__logo-sub">BEAUTY CLINIC</span>
+          </a>
+          <p class="footer__address">東京都港区南青山3-1-30 AURA BLDG 5F</p>
+        </div>
+        <nav class="footer__nav">
+          <ul class="footer__nav-list">
+            <li><a href="#treatment">MENU</a></li>
+            <li><a href="#treatment">TREATMENT</a></li>
+            <li><a href="#doctor">DOCTOR</a></li>
+            <li><a href="#price">PRICE</a></li>
+            <li><a href="#access">ACCESS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+        <div class="footer__sns">
+          <a href="#" class="footer__sns-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="footer__sns-link" aria-label="LINE">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.93 1.95 5.5 4.86 7.17-.17.62-.62 2.27-.71 2.62-.12.44.16.43.34.31.14-.09 2.19-1.49 3.08-2.1.78.12 1.58.18 2.43.18 5.52 0 10-3.82 10-8.5S17.52 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="footer__sns-link" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-6.8-8.5L20 4h-2l-5.2 6.3L8 4H4z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 AURA BEAUTY CLINIC. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
